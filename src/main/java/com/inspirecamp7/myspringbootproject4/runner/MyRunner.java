@@ -19,9 +19,14 @@ public class MyRunner implements ApplicationRunner {
     @Value("${myboot.name}")
     String myBootName;
 
+    @Value("${myboot.age}")
+    int mybootAge;
+
     @Override
     public void run(ApplicationArguments args) throws Exception {
         System.out.println("환경변수 myboot.name = " + myBootName);
+        System.out.println("환경변수 myboot.age = " + mybootAge);
+
         System.out.println("server.port Program argument 확인 " + args.containsOption("server.port"));
         System.out.println("myboot.name Program argument 확인 " + args.containsOption("myboot.name"));
 
