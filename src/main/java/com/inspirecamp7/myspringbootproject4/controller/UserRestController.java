@@ -1,18 +1,22 @@
 package com.inspirecamp7.myspringbootproject4.controller;
 
 import com.inspirecamp7.myspringbootproject4.repository.UserRepository;
+import lombok.RequiredArgsConstructor;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 @RequestMapping("/api/users")
+@RequiredArgsConstructor
 public class UserRestController {
-    private UserRepository userRepository;
+    private final UserRepository userRepository;
 
     //Constructor Injection
-    public UserRestController(UserRepository userRepository) {
-        System.out.println("UserRepository 구현클래스명 = " + userRepository.getClass().getName());
-        this.userRepository = userRepository;
-    }
+//    public UserRestController(UserRepository userRepository) {
+//        System.out.println("UserRepository 구현클래스명 = " + userRepository.getClass().getName());
+//        this.userRepository = userRepository;
+//    }
+
+
 }
