@@ -6,6 +6,7 @@ import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
+import java.util.Optional;
 
 @RestController
 @RequestMapping("/api/users")
@@ -35,5 +36,11 @@ public class UserRestController {
         return userRepository.findAll();
     }
 
+    //Id(PK)로 User 조회
+    @GetMapping("/{id}")
+    public UserEntity getUserById(@PathVariable Long id){
+        Optional<UserEntity> optionalUser = userRepository.findById(id);
+
+    }
 
 }
