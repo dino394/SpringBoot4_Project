@@ -40,7 +40,8 @@ public class UserRestController {
     @GetMapping("/{id}")
     public UserEntity getUserById(@PathVariable Long id){
         Optional<UserEntity> optionalUser = userRepository.findById(id);
-
+        UserEntity user = optionalUser.orElseThrow();
+        return user;
     }
 
 }
