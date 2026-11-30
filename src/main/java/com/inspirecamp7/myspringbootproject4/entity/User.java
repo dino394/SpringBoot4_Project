@@ -3,6 +3,9 @@ package com.inspirecamp7.myspringbootproject4.entity;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;
+import org.hibernate.annotations.CreationTimestamp;
+
+import java.time.LocalDateTime;
 
 @Entity
 @Table(name = "users")
@@ -17,5 +20,9 @@ public class User {
 
     @Column(unique = true, nullable= false)
     private String email;
+
+    @Column(nullable = false, updatable = false)
+    @CreationTimestamp
+    private LocalDateTime createdAt;
 
 }
