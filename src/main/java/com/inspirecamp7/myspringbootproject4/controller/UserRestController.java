@@ -75,6 +75,8 @@ public class UserRestController {
         UserEntity user = userRepository.findById(id)
                 .orElseThrow(() -> new BusinessException("User Not Found", HttpStatus.NOT_FOUND));
         userRepository.delete(user);
+        //userRepository.deleteById(id);
+
         //return ResponseEntity.ok(user);
         return ResponseEntity.ok().build();
     }
