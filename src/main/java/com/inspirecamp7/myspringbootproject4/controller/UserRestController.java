@@ -22,7 +22,9 @@ public class UserRestController {
 
     @PostMapping
     public UserEntity create(@RequestBody UserEntity user){
-
+//        UserEntity savedUser = userRepository.save(user);
+//        return savedUser;
+        return userRepository.save(user);
     }
 
 }
