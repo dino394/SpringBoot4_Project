@@ -16,11 +16,11 @@ import java.util.Set;
 import java.util.function.Consumer;
 
 @Component
-<<<<<<< HEAD
+
 @Order(1)
-=======
+
 @Order(2)
->>>>>>> a6aa744 (MyRunner add)
+(MyRunner add)
 public class MyRunner implements ApplicationRunner {
     @Value("${myboot.name}")
     String myBootName;
