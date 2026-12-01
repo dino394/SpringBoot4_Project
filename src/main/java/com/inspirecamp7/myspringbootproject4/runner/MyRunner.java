@@ -17,10 +17,14 @@ import java.util.function.Consumer;
 
 @Component
 
+
 @Order(1)
 
 @Order(2)
 (MyRunner add)
+
+@Order(2)
+
 public class MyRunner implements ApplicationRunner {
     @Value("${myboot.name}")
     String myBootName;
