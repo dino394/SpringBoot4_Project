@@ -32,9 +32,12 @@ build/
 
 ### VS Code ###
 .vscode/
+<<<<<<< HEAD
 
 .DS_Store
 
 ### postman ###
 .postman/
 postman/
+=======
+>>>>>>> upstream/main
